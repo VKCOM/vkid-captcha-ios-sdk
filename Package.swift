@@ -44,8 +44,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "VKCaptchaSDK",
-            url: "https://artifactory-external.vkpartner.ru/artifactory/vk-id-captcha/ios/VKCaptchaSDK-0.1.5/VKCaptchaSDK.xcframework.zip",
-            checksum: "a895e78620e26701d584b5d90c012fb9e9fd686b3636db2b628cae1d79c764a4"
+            url: "https://nexus-external.vkteam.ru/repository/vk-id-captcha/ios/VKCaptchaSDK-0.1.6/VKCaptchaSDK.xcframework.zip",
+            checksum: "db058af1a41f7572b682d2ffd7a5418d4cfc6756ae46cd26e4f99d44959f8459"
         ),
     ]
 )
