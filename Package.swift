@@ -34,7 +34,7 @@ import PackageDescription
 let package = Package(
     name: "VKCaptchaSDK",
     defaultLocalization: "ru",
-    platforms: [.iOS(.v12)],
+    platforms: [.iOS(.v15)],
     products: [
         .library(
             name: "VKCaptchaSDK",
@@ -44,8 +44,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "VKCaptchaSDK",
-            url: "https://nexus-external.vkteam.ru/repository/vk-id-captcha/ios/VKCaptchaSDK-0.1.6/VKCaptchaSDK.xcframework.zip",
-            checksum: "db058af1a41f7572b682d2ffd7a5418d4cfc6756ae46cd26e4f99d44959f8459"
+            url: "https://nexus-external.vkteam.ru/repository/vk-id-captcha/ios/VKCaptchaSDK-1.0.0/VKCaptchaSDK.xcframework.zip",
+            checksum: "493597c21d73b7610f5e0b6075f71b9bb8d6d48f522cc2f9531e49457dd8419a"
         ),
     ]
 )
